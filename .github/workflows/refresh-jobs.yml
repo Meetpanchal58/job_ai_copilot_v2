@@ -1,0 +1,75 @@
+name: Refresh Job Radar Data
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 2 * * *" # Daily at 08:00 IST
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: refresh-jobs
+  cancel-in-progress: true
+
+jobs:
+  collect-classify-build:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install collector dependencies
+        run: pip install -r requirements-mcp-collector.txt
+
+      - name: Run collector
+        run: python collector/mcp_collector.py
+
+      - name: Classify jobs from JD content
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python tools/classify_jobs.py
+
+      - name: Rebuild static artifact
+        run: python tools/build_artifact.py
+
+      - name: Commit and push updated data and artifact
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/job_listings_data_raw.csv data/job_listings_data.csv web/artifact/index.html
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No changes to commit."
+          else
+            git commit -m "chore: refresh job radar data [skip ci]"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Upload Pages artifact
+        if: steps.commit.outputs.changed == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/artifact
+
+  deploy:
+    needs: collect-classify-build
+    if: needs.collect-classify-build.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

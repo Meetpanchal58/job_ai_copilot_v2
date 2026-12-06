@@ -1,0 +1,106 @@
+{
+  "days_window": 7,
+  "target_cities": [
+    "Mumbai",
+    "Gurugram",
+    "Bengaluru",
+    "Bangalore",
+    "Pune"
+  ],
+  "city_aliases": {
+    "Bangalore": "Bengaluru",
+    "Gurgaon": "Gurugram"
+  },
+  "target_roles": [
+    {
+      "name": "Data Analyst",
+      "description": "Analyzes structured and unstructured datasets, writes SQL queries, builds dashboards and BI reports in Tableau, Power BI, or Looker, tracks KPIs, conducts funnel, cohort, pricing, or A/B test analysis, and delivers actionable business insights."
+    },
+    {
+      "name": "Business Analyst",
+      "description": "Partners with business and product stakeholders to gather requirements, map business processes, translate operational needs into functional specifications, evaluate product or commercial metrics, and drive data-backed business decisions."
+    },
+    {
+      "name": "Data Scientist",
+      "description": "Develops statistical, predictive, and machine learning models, designs experiments and causal inference studies, engineers features, works with Python, scikit-learn, PyTorch, XGBoost, NLP, LLMs, or RAG pipelines, and deploys data science solutions."
+    }
+  ],
+  "candidate_profile": {
+    "summary": "Data Analyst, Business Analyst, and Data Scientist experienced in SQL, Python, pandas, numpy, scikit-learn, PyTorch, XGBoost, LightGBM, DuckDB, A/B testing, hypothesis testing, causal inference, statistics, pricing analysis, funnel and cohort analysis, churn modeling, Tableau, Power BI, Looker, Adobe Analytics, AppsFlyer, Excel, LLMs, RAG, LangChain, LangGraph, OpenAI, Pinecone, FAISS, embeddings, AWS, Redshift, Fargate, ETL, Docker, and FastAPI.",
+    "skills": [
+      "SQL",
+      "Python",
+      "pandas",
+      "numpy",
+      "scikit-learn",
+      "PyTorch",
+      "DuckDB",
+      "Git",
+      "A/B testing",
+      "hypothesis testing",
+      "causal inference",
+      "statistics",
+      "pricing analysis",
+      "funnel analysis",
+      "cohort analysis",
+      "Tableau",
+      "data visualization",
+      "Adobe Analytics",
+      "AppsFlyer",
+      "Excel",
+      "XGBoost",
+      "LightGBM",
+      "logistic regression",
+      "k-means",
+      "churn",
+      "recommender systems",
+      "feature engineering",
+      "LLM",
+      "RAG",
+      "LangChain",
+      "LangGraph",
+      "OpenAI",
+      "Pinecone",
+      "FAISS",
+      "embeddings",
+      "AWS",
+      "Redshift",
+      "Fargate",
+      "ETL",
+      "Docker",
+      "FastAPI",
+      "Power BI",
+      "Looker",
+      "machine learning",
+      "segmentation",
+      "dashboards",
+      "reporting",
+      "forecasting",
+      "regression",
+      "classification",
+      "clustering"
+    ]
+  },
+  "collector": {
+    "jseek_url": "https://jseek.co/mcp",
+    "freehire_url": "https://freehire.me/api/v1",
+    "freehire_page_limit": 100,
+    "freehire_max_offset": 1000,
+    "merge_sources": true,
+    "request_timeout_sec": 30
+  },
+  "classifier": {
+    "provider": "gemini",
+    "gemini_model": "gemini-2.5-flash",
+    "min_semantic_score": 0.16,
+    "max_description_chars": 6000
+  },
+  "paths": {
+    "company_csv": "data/company_scores.csv",
+    "raw_csv": "data/job_listings_data_raw.csv",
+    "final_csv": "data/job_listings_data.csv",
+    "log_path": "data/job_listings_collector_run.log",
+    "template_html": "web/artifact/template.html",
+    "output_html": "web/artifact/index.html"
+  }
+}
