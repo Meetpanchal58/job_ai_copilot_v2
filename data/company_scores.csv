@@ -1,0 +1,202 @@
+rank,company,decision,total,data_team,brand,domain_fit,culture,hires_1_5yrs,primary_city,cities,segment,source
+1,AB InBev,Keep,10,3,2,2,2,1,Bengaluru,Bengaluru,Consumer analytics hub,New
+2,American Express,Keep,10,3,2,2,2,1,Gurugram & Noida,"Gurugram, Bengaluru, Mumbai",Payments,Your original list
+3,Lowe's,Keep,10,3,2,2,2,1,Bengaluru,Bengaluru,Retail tech,New
+4,Mastercard,Keep,10,3,2,2,2,1,Mumbai,"Navi Mumbai, Pune, Gurugram",Payments,Your original list
+5,Target,Keep,10,3,2,2,2,1,Bengaluru,Bengaluru,Retail tech,New
+6,Tesco,Keep,10,3,2,2,2,1,Bengaluru,Bengaluru,Retail tech,New
+7,Walmart Global Tech,Keep,10,3,2,2,2,1,Bengaluru,Bengaluru,Retail tech,New
+8,Amazon,Keep,9,3,2,2,1,1,Bengaluru,"Bengaluru, Mumbai, Gurugram",Internet,Your original list
+9,Barclays,Keep,9,3,2,1,2,1,Pune,"Pune, Mumbai, Noida",Global bank,Your original list
+10,Bharti Airtel,Keep,9,3,2,2,1,1,Gurugram & Noida,Gurugram,Telecom,New
+11,Colgate-Palmolive,Keep,9,2,2,2,2,1,Mumbai,Mumbai,FMCG,Your original list
+12,Diageo India,Keep,9,2,2,2,2,1,Bengaluru,"Bengaluru, Mumbai",Consumer,Your original list
+13,Expedia,Keep,9,2,2,2,2,1,Gurugram & Noida,Gurugram,Travel,New
+14,Flipkart,Keep,9,3,2,2,1,1,Bengaluru,Bengaluru,E-commerce,New
+15,General Mills,Keep,9,2,2,2,2,1,Mumbai,Mumbai,FMCG,Your original list
+16,Hindustan Unilever,Keep,9,2,2,2,2,1,Mumbai,"Mumbai, Bengaluru",FMCG,Your original list
+17,Intuit,Keep,9,2,2,2,2,1,Bengaluru,Bengaluru,Fintech software,New
+18,Kenvue,Keep,9,2,2,2,2,1,Mumbai,"Mumbai, Bengaluru",Consumer health,Mumbai addition
+19,Mondelez,Keep,9,2,2,2,2,1,Mumbai,Mumbai,FMCG,Your original list
+20,Morningstar,Keep,9,3,2,1,2,1,Mumbai,Navi Mumbai,Investment data,Your original list
+21,Myntra,Keep,9,3,2,2,1,1,Bengaluru,Bengaluru,E-commerce,New
+22,NielsenIQ,Keep,9,3,2,2,1,1,Mumbai,"Mumbai, Pune, Bengaluru",Consumer data,Your original list
+23,Nike,Keep,9,2,2,2,2,1,Bengaluru,Bengaluru,Consumer,New
+24,PayPal,Keep,9,2,2,2,2,1,Bengaluru,Bengaluru,Payments,New
+25,PhonePe,Keep,9,3,2,2,1,1,Bengaluru,Bengaluru,Payments,New
+26,Procter & Gamble,Keep,9,2,2,2,2,1,Mumbai,Mumbai,FMCG,Your original list
+27,Sainsbury's,Keep,9,2,2,2,2,1,Bengaluru,Bengaluru,Retail tech,New
+28,Swiggy,Keep,9,3,2,2,1,1,Bengaluru,Bengaluru,Food & quick commerce,New
+29,Synchrony,Keep,9,2,2,2,2,1,Bengaluru,Bengaluru,Cards,New
+30,Titan,Keep,9,2,2,2,2,1,Bengaluru,Bengaluru,Retail,New
+31,Uber,Keep,9,2,2,2,2,1,Bengaluru,"Bengaluru, Gurugram",Mobility,New
+32,Visa,Keep,9,2,2,2,2,1,Bengaluru,"Bengaluru, Mumbai",Payments,Your original list
+33,Zomato & Blinkit (Eternal),Keep,9,3,2,2,1,1,Gurugram & Noida,Gurugram,Food & quick commerce,New
+34,Aditya Birla Capital,Keep,8,2,2,2,1,1,Mumbai,Mumbai,Financial services,Your original list
+35,Adobe,Keep,8,2,2,2,2,0,Gurugram & Noida,"Noida, Bengaluru",Software,New
+36,Allstate,Keep,8,2,2,1,2,1,Bengaluru,"Bengaluru, Pune",Insurance,New
+37,Angel One,Keep,8,2,2,2,1,1,Mumbai,Mumbai,Broking,Mumbai addition
+38,ANZ,Keep,8,2,2,1,2,1,Bengaluru,Bengaluru,Global bank,New
+39,Asian Paints,Keep,8,2,2,2,1,1,Mumbai,Mumbai,Consumer,Your original list
+40,AstraZeneca,Keep,8,2,2,1,2,1,Bengaluru,Bengaluru,Pharma,New
+41,Axis Bank,Keep,8,3,2,2,0,1,Mumbai,Mumbai,Indian bank,Your original list
+42,Axis Max Life,Keep,8,2,2,2,1,1,Gurugram & Noida,Gurugram,Insurance,New
+43,Bajaj Allianz (General & Life),Keep,8,2,2,2,1,1,Pune,Pune,Insurance,New
+44,Bajaj Finance,Keep,8,3,2,2,0,1,Pune,"Pune, Mumbai",Lending,Your original list
+45,Bank of America,Keep,8,3,2,1,1,1,Mumbai,"Mumbai, Gurugram",Global bank,Your original list
+46,BlackRock,Keep,8,3,2,0,2,1,Gurugram & Noida,"Gurugram, Mumbai",Asset manager,Your original list
+47,Coca-Cola,Keep,8,1,2,2,2,1,Gurugram & Noida,Gurugram,FMCG,New
+48,CRED,Keep,8,2,2,2,1,1,Bengaluru,Bengaluru,Fintech,New
+49,DBS Bank,Keep,8,2,2,1,2,1,Mumbai,Mumbai,Global bank,Mumbai addition
+50,Experian,Keep,8,2,2,1,2,1,Mumbai,Mumbai,Credit bureau,Mumbai addition
+51,Goldman Sachs,Keep,8,3,2,1,1,1,Bengaluru,"Bengaluru, Mumbai",Global bank,Your original list
+52,Google,Keep,8,2,2,2,2,0,Bengaluru,"Bengaluru, Gurugram",Big tech,New
+53,Groww,Keep,8,2,2,2,1,1,Bengaluru,Bengaluru,Broking,New
+54,GSK,Keep,8,2,2,1,2,1,Mumbai,"Mumbai, Bengaluru",Pharma,Mumbai addition
+55,H&M,Keep,8,1,2,2,2,1,Bengaluru,Bengaluru,Retail,New
+56,HDFC Bank,Keep,8,3,2,2,0,1,Mumbai,Mumbai,Indian bank,Your original list
+57,HDFC ERGO,Keep,8,2,2,2,1,1,Mumbai,Mumbai,Insurance,New
+58,HDFC Life,Keep,8,2,2,2,1,1,Mumbai,Mumbai,Insurance,Mumbai addition
+59,HSBC,Keep,8,3,2,1,1,1,Pune,"Pune, Bengaluru, Mumbai",Global bank,Your original list
+60,ICICI Bank,Keep,8,3,2,2,0,1,Mumbai,Mumbai,Indian bank,Your original list
+61,ICICI Lombard,Keep,8,2,2,2,1,1,Mumbai,Mumbai,Insurance,Mumbai addition
+62,ICICI Prudential Life,Keep,8,2,2,2,1,1,Mumbai,Mumbai,Insurance,Mumbai addition
+63,IDFC First Bank,Keep,8,2,2,2,1,1,Mumbai,Mumbai,Indian bank,Your original list
+64,IndiGo,Keep,8,2,2,2,1,1,Gurugram & Noida,Gurugram,Airline,New
+65,Info Edge (Naukri),Keep,8,2,2,2,1,1,Gurugram & Noida,Noida,Internet,New
+66,Jio Platforms,Keep,8,3,2,2,0,1,Mumbai,Navi Mumbai,Telecom & digital,Your original list
+67,JioStar,Keep,8,2,2,2,1,1,Mumbai,Mumbai,Media & streaming,Your original list
+68,Johnson & Johnson,Keep,8,2,2,1,2,1,Mumbai,Mumbai,Healthcare,Your original list
+69,JPMorganChase,Keep,8,3,2,1,1,1,Mumbai,"Mumbai, Bengaluru",Global bank,Your original list
+70,Kotak Mahindra Bank (incl. Kotak Securities),Keep,8,3,2,2,0,1,Mumbai,Mumbai,Indian bank,Your original list
+71,L&T Finance,Keep,8,2,2,2,1,1,Mumbai,Mumbai,Lending,New
+72,L'Oréal India,Keep,8,1,2,2,2,1,Mumbai,Mumbai,Consumer,Your original list
+73,MakeMyTrip,Keep,8,2,2,2,1,1,Gurugram & Noida,Gurugram,Travel,New
+74,Marks & Spencer,Keep,8,1,2,2,2,1,Bengaluru,Bengaluru,Retail tech,New
+75,Meesho,Keep,8,2,2,2,1,1,Bengaluru,Bengaluru,E-commerce,New
+76,Morgan Stanley,Keep,8,3,2,1,1,1,Mumbai,"Mumbai, Bengaluru",Global bank,Your original list
+77,MSCI,Keep,8,3,2,0,2,1,Mumbai,"Mumbai, Pune",Index & data,Your original list
+78,NatWest,Keep,8,2,2,1,2,1,Gurugram & Noida,"Gurugram, Bengaluru",Global bank,New
+79,Novo Nordisk,Keep,8,2,2,1,2,1,Bengaluru,Bengaluru,Pharma,New
+80,Nykaa,Keep,8,2,2,2,1,1,Mumbai,Mumbai,E-commerce,Your original list
+81,Optum (UnitedHealth),Keep,8,3,2,0,2,1,Gurugram & Noida,"Gurugram, Noida",Health insurance,New
+82,PepsiCo,Keep,8,1,2,2,2,1,Gurugram & Noida,Gurugram,FMCG,New
+83,Pernod Ricard,Keep,8,1,2,2,2,1,Gurugram & Noida,Gurugram,Consumer,New
+84,Pfizer,Keep,8,2,2,1,2,1,Mumbai,Mumbai,Pharma,Mumbai addition
+85,Ralph Lauren,Keep,8,1,2,2,2,1,Bengaluru,Bengaluru,Retail,New
+86,Razorpay,Keep,8,2,2,2,1,1,Bengaluru,Bengaluru,Payments,New
+87,Reckitt,Keep,8,2,2,2,1,1,Gurugram & Noida,Gurugram,FMCG,New
+88,"Reliance Retail (JioMart, Ajio)",Keep,8,3,2,2,0,1,Mumbai,"Mumbai, Bengaluru",Retail & e-commerce,Your original list
+89,S&P Global,Keep,8,3,2,0,2,1,Gurugram & Noida,"Gurugram, Mumbai",Ratings & data,Your original list
+90,SBI Card,Keep,8,2,2,2,1,1,Gurugram & Noida,Gurugram,Cards,Mumbai addition
+91,Tata Capital,Keep,8,2,2,2,1,1,Mumbai,Mumbai,Lending,Mumbai addition
+92,Tata Digital (Tata Neu),Keep,8,2,2,2,1,1,Bengaluru,"Bengaluru, Mumbai",Consumer platform,New
+93,TransUnion CIBIL,Keep,8,3,2,1,1,1,Mumbai,"Mumbai, Pune",Credit bureau,Mumbai addition
+94,Upstox,Keep,8,2,2,2,1,1,Mumbai,Mumbai,Broking,New
+95,Urban Company,Keep,8,2,2,2,1,1,Gurugram & Noida,Gurugram,Internet,New
+96,Wells Fargo,Keep,8,3,2,1,1,1,Bengaluru,Bengaluru,Global bank,New
+97,Abbott,Drop,7,2,2,1,1,1,Mumbai,Mumbai,Healthcare,Mumbai addition
+98,Allianz,Drop,7,2,2,0,2,1,Pune,Pune,Insurance,New
+99,Ameriprise,Drop,7,2,2,0,2,1,Gurugram & Noida,"Gurugram, Noida",Asset manager,New
+100,Bajaj Finserv,"Your call (your pick, below cutoff)",7,2,2,2,0,1,Pune,Pune,Financial services,Your original list
+101,BigBasket,Drop,7,2,2,2,0,1,Bengaluru,Bengaluru,Grocery e-commerce,New
+102,Bloomberg,Drop,7,2,2,0,2,1,Mumbai,Mumbai,Market data,Mumbai addition
+103,BNP Paribas,"Your call (your pick, below cutoff)",7,3,2,0,1,1,Mumbai,Mumbai,Global bank,Your original list
+104,BNY,Drop,7,2,2,0,2,1,Pune,Pune,Custody bank,New
+105,BP,Drop,7,2,2,0,2,1,Pune,Pune,Energy,New
+106,Britannia,Drop,7,1,2,2,1,1,Bengaluru,Bengaluru,FMCG,New
+107,Capital One,Drop,7,1,2,2,2,0,Bengaluru,Bengaluru,Cards,New
+108,Dabur,Drop,7,1,2,2,1,1,Gurugram & Noida,Delhi NCR,FMCG,New
+109,Delhivery,Drop,7,2,2,1,1,1,Gurugram & Noida,Gurugram,Logistics,New
+110,Deutsche Bank,"Your call (your pick, below cutoff)",7,3,2,0,1,1,Pune,"Pune, Mumbai, Bengaluru",Global bank,Your original list
+111,DMart,Drop,7,1,2,2,1,1,Mumbai,Mumbai,Retail,Mumbai addition
+112,eBay,Drop,7,1,2,2,2,0,Bengaluru,Bengaluru,E-commerce,New
+113,FedEx,"Keep (Target, below cutoff)",7,2,2,1,1,1,Mumbai,Mumbai,Logistics,Your original list
+114,Fidelity International,Drop,7,2,2,0,2,1,Gurugram & Noida,"Gurugram, Bengaluru",Asset manager,New
+115,Fidelity Investments,Drop,7,2,2,0,2,1,Bengaluru,Bengaluru,Asset manager,New
+116,FirstCry,Drop,7,2,2,2,0,1,Pune,Pune,E-commerce,New
+117,Fiserv,Drop,7,2,2,1,1,1,Pune,Pune,Payments tech,New
+118,Freshworks,Drop,7,1,2,1,2,1,Bengaluru,Bengaluru,SaaS,New
+119,Godrej Consumer Products,"Your call (your pick, below cutoff)",7,1,2,2,1,1,Mumbai,Mumbai,FMCG,Your original list
+120,InMobi,Drop,7,2,2,1,1,1,Bengaluru,Bengaluru,Ad tech,New
+121,John Deere,Drop,7,2,2,0,2,1,Pune,Pune,Industrial,New
+122,Jubilant FoodWorks,Drop,7,1,2,2,1,1,Gurugram & Noida,Noida,QSR,New
+123,Lenskart,Drop,7,2,2,2,0,1,Gurugram & Noida,Gurugram,Retail & e-commerce,New
+124,LinkedIn,Drop,7,1,2,2,2,0,Bengaluru,Bengaluru,Big tech,New
+125,LSEG,"Keep (Target, below cutoff)",7,2,2,0,2,1,Mumbai,"Mumbai, Bengaluru",Market data,Your original list
+126,Mahindra & Mahindra,"Your call (your pick, below cutoff)",7,2,2,1,1,1,Mumbai,Mumbai,Auto & group,Your original list
+127,Marico,"Your call (your pick, below cutoff)",7,1,2,2,1,1,Mumbai,Mumbai,FMCG,Your original list
+128,Maruti Suzuki,Drop,7,2,2,1,1,1,Gurugram & Noida,Gurugram,Auto,New
+129,Mercedes-Benz India,Drop,7,1,2,1,2,1,Pune,Pune,Auto,New
+130,Meta,Drop,7,1,2,2,2,0,Gurugram & Noida,Gurugram,Big tech,New
+131,Microsoft,Drop,7,2,2,1,2,0,Bengaluru,"Bengaluru, Noida",Big tech,New
+132,Moody's,Drop,7,2,2,0,2,1,Bengaluru,"Bengaluru, Gurugram",Ratings & data,New
+133,Navi,Drop,7,2,1,2,1,1,Bengaluru,Bengaluru,Fintech,New
+134,Nestlé India,Drop,7,1,2,2,1,1,Gurugram & Noida,Gurugram,FMCG,New
+135,Netflix,Drop,7,1,2,2,2,0,Mumbai,Mumbai,Streaming,Mumbai addition
+136,Northern Trust,Drop,7,2,2,0,2,1,Pune,"Pune, Bengaluru",Custody bank,New
+137,OYO,Drop,7,2,2,2,0,1,Gurugram & Noida,Gurugram,Travel,New
+138,Paytm,Drop,7,2,2,2,0,1,Gurugram & Noida,Noida,Payments,New
+139,Piramal Finance,Drop,7,2,1,2,1,1,Mumbai,Mumbai,Lending,New
+140,Policybazaar (PB Fintech),Drop,7,2,2,2,0,1,Gurugram & Noida,Gurugram,Insurtech,New
+141,Principal Global,Drop,7,2,2,0,2,1,Pune,Pune,Asset manager,New
+142,PubMatic,Drop,7,1,2,1,2,1,Pune,Pune,Ad tech,New
+143,Purplle,Drop,7,1,2,2,1,1,Mumbai,Mumbai,E-commerce,New
+144,Rapido,Drop,7,2,2,2,0,1,Bengaluru,Bengaluru,Mobility,New
+145,Shell,Drop,7,2,2,0,2,1,Bengaluru,Bengaluru,Energy,New
+146,Sony Pictures Networks India,Drop,7,1,2,2,1,1,Mumbai,Mumbai,Media,Mumbai addition
+147,Spotify,"Your call (your pick, below cutoff)",7,1,2,2,2,0,Mumbai,Mumbai,Internet,Your original list
+148,Standard Chartered,"Your call (your pick, below cutoff)",7,2,2,1,1,1,Bengaluru,"Bengaluru, Mumbai",Global bank,Your original list
+149,Sun Life,Drop,7,1,2,1,2,1,Gurugram & Noida,Gurugram,Insurance,New
+150,Swiss Re,Drop,7,2,2,0,2,1,Bengaluru,Bengaluru,Reinsurance,New
+151,Tata Consumer Products,"Your call (your pick, below cutoff)",7,1,2,2,1,1,Mumbai,"Mumbai, Bengaluru",FMCG,Your original list
+152,Tata Motors,Drop,7,2,2,1,1,1,Pune,Pune,Auto,New
+153,"Trent (Westside, Zudio)",Drop,7,1,2,2,1,1,Mumbai,Mumbai,Retail,Mumbai addition
+154,UBS,"Your call (your pick, below cutoff)",7,3,2,0,1,1,Pune,"Pune, Mumbai",Global bank,Your original list
+155,Zepto,Drop,7,2,2,2,0,1,Mumbai,"Mumbai, Bengaluru",Quick commerce,New
+156,Airbus,Drop,6,1,2,0,2,1,Bengaluru,Bengaluru,Aerospace,New
+157,Atlas Copco,Drop,6,1,2,0,2,1,Pune,Pune,Industrial,New
+158,Atlassian,Drop,6,1,2,1,2,0,Bengaluru,Bengaluru,SaaS,New
+159,Bajaj Auto,Drop,6,1,2,1,1,1,Pune,Pune,Auto,New
+160,BMC Software,Drop,6,1,2,0,2,1,Pune,Pune,Software,New
+161,Cars24,Drop,6,1,2,2,0,1,Gurugram & Noida,Gurugram,Auto e-commerce,New
+162,Cummins,Drop,6,1,2,0,2,1,Pune,Pune,Industrial,New
+163,GE HealthCare,Drop,6,1,2,0,2,1,Bengaluru,Bengaluru,Healthcare tech,New
+164,Hero MotoCorp,Drop,6,1,2,1,1,1,Gurugram & Noida,Delhi NCR,Auto,New
+165,Media.net,"Your call (your pick, below cutoff)",6,2,1,1,1,1,Mumbai,Mumbai,Ad tech,Your original list
+166,Mercedes-Benz R&D,Drop,6,1,2,0,2,1,Bengaluru,Bengaluru,Auto,New
+167,Michelin,Drop,6,1,2,0,2,1,Pune,Pune,Auto,New
+168,Motilal Oswal,Drop,6,2,2,1,0,1,Mumbai,Mumbai,Broking & wealth,New
+169,Netcore Cloud,"Your call (your pick, below cutoff)",6,1,1,2,1,1,Mumbai,Mumbai,Marketing SaaS,Your original list
+170,Nomura,"Your call (your pick, below cutoff)",6,2,2,0,1,1,Mumbai,Mumbai,Global bank,Your original list
+171,NSE,Drop,6,2,2,0,1,1,Mumbai,Mumbai,Exchange,Mumbai addition
+172,Philips,Drop,6,1,2,0,2,1,Bengaluru,"Bengaluru, Pune",Healthcare tech,New
+173,Pidilite,"Your call (your pick, below cutoff)",6,1,2,1,1,1,Mumbai,Mumbai,Consumer,Your original list
+174,Pine Labs,Drop,6,1,2,1,1,1,Gurugram & Noida,Noida,Payments,New
+175,Salesforce,Drop,6,1,2,1,2,0,Bengaluru,Bengaluru,Software,New
+176,Samsung,Drop,6,1,2,1,1,1,Gurugram & Noida,"Noida, Gurugram",Electronics,New
+177,SAP Labs,Drop,6,1,2,0,2,1,Bengaluru,Bengaluru,Software,New
+178,Schneider Electric,Drop,6,1,2,0,2,1,Bengaluru,"Bengaluru, Gurugram",Industrial,New
+179,Siemens Healthineers,Drop,6,1,2,0,2,1,Bengaluru,Bengaluru,Healthcare tech,New
+180,Société Générale,Drop,6,2,2,0,1,1,Bengaluru,Bengaluru,Global bank,New
+181,State Street,Drop,6,2,2,0,1,1,Bengaluru,Bengaluru,Custody bank,New
+182,Tata 1mg,Drop,6,1,1,2,1,1,Gurugram & Noida,Gurugram,Health e-commerce,New
+183,Tata AIA Life,Drop,6,1,2,1,1,1,Mumbai,Mumbai,Insurance,Mumbai addition
+184,Volkswagen (Skoda),Drop,6,1,2,1,1,1,Pune,Pune,Auto,New
+185,Volvo Group,Drop,6,1,2,0,2,1,Bengaluru,Bengaluru,Auto,New
+186,Western Union,Drop,6,1,2,1,1,1,Pune,Pune,Payments,New
+187,Wolters Kluwer,Drop,6,1,2,0,2,1,Pune,Pune,Information services,New
+188,Zerodha,Drop,6,1,2,1,2,0,Bengaluru,Bengaluru,Broking,New
+189,Boeing,Drop,5,1,2,0,1,1,Bengaluru,Bengaluru,Aerospace,New
+190,BSE,Drop,5,1,2,0,1,1,Mumbai,Mumbai,Exchange,Mumbai addition
+191,CDSL,Drop,5,1,2,0,1,1,Mumbai,Mumbai,Market infra,Mumbai addition
+192,Cisco,Drop,5,1,2,0,2,0,Bengaluru,Bengaluru,Software,New
+193,Databricks,Drop,5,1,2,0,2,0,Bengaluru,Bengaluru,Software,New
+194,Eaton,Drop,5,1,2,0,1,1,Pune,Pune,Industrial,New
+195,Emerson,Drop,5,1,2,0,1,1,Pune,Pune,Industrial,New
+196,Honeywell,Drop,5,1,2,0,1,1,Bengaluru,"Bengaluru, Pune",Industrial,New
+197,Jefferies,Drop,5,1,2,0,1,1,Mumbai,Mumbai,Investment bank,Mumbai addition
+198,Macquarie,Drop,5,1,2,0,1,1,Gurugram & Noida,Gurugram,Investment bank,New
+199,Nuvama,Drop,5,1,2,0,1,1,Mumbai,Mumbai,Wealth,New
+200,SBI Life,Drop,5,1,2,1,0,1,Mumbai,Mumbai,Insurance,Mumbai addition
+201,Oracle,Drop,4,1,2,0,1,0,Bengaluru,Bengaluru,Software,New

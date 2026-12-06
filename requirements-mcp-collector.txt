@@ -1,0 +1,5 @@
+# Runtime packages for collector/mcp_collector.py (the Job Seek / freehire.me
+# based collector feeding web/artifact/). tools/classify_jobs.py and
+# tools/build_artifact.py use only the standard library.
+requests==2.32.3
+beautifulsoup4==4.12.3

@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Meet's Analytics Job Radar — Mumbai</title>
+<meta name="description" content="Daily Data Analyst / Business Analyst / Data Scientist openings in Mumbai, sourced live via Job Seek + freehire.me, scored against Meet Panchal's resume.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{
+  --bg:#f4f6fb; --bg-grad:#eef1fb; --surface:#ffffff; --surface-2:#f8f9fd; --ink:#121a2d; --muted:#616e89; --line:#e1e6f0;
+  --accent:#3758f9; --accent-ink:#ffffff; --accent-soft:#e8ecff;
+  --da:#1f8a5f; --da-soft:#e2f7ed;
+  --ba:#b5660a; --ba-soft:#fcecd6;
+  --ds:#7c3aed; --ds-soft:#f1e8fd;
+  --fresh:#0f9d58; --fresh-soft:#e1f6ea;
+  --shadow:0 1px 2px rgba(20,30,60,.04), 0 8px 24px -12px rgba(20,30,60,.18);
+  --radius:16px;
+  --display:"Manrope",ui-sans-serif,system-ui,sans-serif;
+  --body:"IBM Plex Sans",ui-sans-serif,system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+:root[data-theme="dark"]{
+  --bg:#0b0f1a; --bg-grad:#0d1220; --surface:#121829; --surface-2:#161d31; --ink:#eaeef7; --muted:#8c97b5; --line:#242d44;
+  --accent:#7d93ff; --accent-ink:#0b0f1a; --accent-soft:#1c2448;
+  --da:#3ddc97; --da-soft:#0f2a22;
+  --ba:#f0a84e; --ba-soft:#3a2810;
+  --ds:#b793fb; --ds-soft:#2a1f45;
+  --fresh:#3ddc97; --fresh-soft:#102a20;
+  --shadow:0 1px 2px rgba(0,0,0,.3), 0 12px 32px -16px rgba(0,0,0,.6);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0b0f1a; --bg-grad:#0d1220; --surface:#121829; --surface-2:#161d31; --ink:#eaeef7; --muted:#8c97b5; --line:#242d44;
+  --accent:#7d93ff; --accent-ink:#0b0f1a; --accent-soft:#1c2448;
+  --da:#3ddc97; --da-soft:#0f2a22;
+  --ba:#f0a84e; --ba-soft:#3a2810;
+  --ds:#b793fb; --ds-soft:#2a1f45;
+  --fresh:#3ddc97; --fresh-soft:#102a20;
+  --shadow:0 1px 2px rgba(0,0,0,.3), 0 12px 32px -16px rgba(0,0,0,.6);
+}}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:
+    radial-gradient(1100px 480px at 85% -10%, var(--accent-soft), transparent 60%),
+    var(--bg-grad);
+  color:var(--ink); font-family:var(--body); font-size:15px; line-height:1.5; min-height:100vh;
+}
+img{max-width:100%}
+a{color:inherit}
+.wrap{max-width:1320px;margin:0 auto;padding:28px 20px 72px}
+
+/* ---------- header ---------- */
+header.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#8f6bff);display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--display);font-weight:800;font-size:17px;box-shadow:var(--shadow)}
+.brand h1{font-family:var(--display);font-weight:800;font-size:clamp(1.3rem,3vw,1.7rem);margin:0;letter-spacing:-.01em}
+.brand p{margin:2px 0 0;color:var(--muted);font-size:13px}
+.hdr-actions{display:flex;gap:8px;align-items:center}
+.icon-btn{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:16px}
+.icon-btn:hover{border-color:var(--accent)}
+
+/* ---------- stat strip ---------- */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:22px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-family:var(--display);font-weight:800;font-size:1.5rem}
+.stat span{color:var(--muted);font-size:12.5px;text-transform:uppercase;letter-spacing:.05em}
+.stat.da b{color:var(--da)} .stat.ba b{color:var(--ba)} .stat.ds b{color:var(--ds)}
+
+/* ---------- controls ---------- */
+.controls{position:sticky;top:0;z-index:5;background:var(--bg-grad);padding:18px 0 12px;margin-top:8px}
+.controls-inner{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px}
+.search{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:10px;padding:9px 12px;background:var(--surface-2)}
+.search input{border:0;background:transparent;outline:0;color:var(--ink);font:14px var(--body);width:100%}
+.filter-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.msel{position:relative}
+.msel>summary{list-style:none;cursor:pointer;border:1px solid var(--line);border-radius:10px;background:var(--surface-2);padding:8px 12px;font-size:13px;display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--ink)}
+.msel>summary::-webkit-details-marker{display:none}
+.msel>summary:after{content:"▾";color:var(--muted);font-size:11px}
+.msel[open]>summary:after{content:"▴"}
+.msel .panel{position:absolute;top:calc(100% + 6px);left:0;min-width:230px;max-width:320px;max-height:260px;overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px;box-shadow:var(--shadow);z-index:6}
+.msel .panel label{display:flex;align-items:center;gap:8px;padding:5px 6px;border-radius:6px;font-size:13px;cursor:pointer}
+.msel .panel label:hover{background:var(--surface-2)}
+.msel .panel .row-actions{display:flex;justify-content:space-between;padding:2px 6px 8px;font-size:12px;color:var(--accent)}
+.msel .panel .row-actions span{cursor:pointer;text-decoration:underline}
+select.plain{border:1px solid var(--line);border-radius:10px;background:var(--surface-2);color:var(--ink);padding:8px 12px;font:13px var(--body);width:100%}
+.range-row{display:flex;align-items:center;gap:10px}
+.range-row input[type=range]{flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;background:var(--accent-soft);color:var(--accent);padding:4px 9px;border-radius:999px}
+.chip button{border:0;background:transparent;color:inherit;cursor:pointer;font-size:13px;line-height:1;padding:0}
+.reset-link{font-size:12.5px;color:var(--muted);text-decoration:underline;cursor:pointer;align-self:center}
+
+/* ---------- sort/count bar ---------- */
+.toolbar{display:flex;justify-content:space-between;align-items:center;margin:16px 2px 10px;gap:10px;flex-wrap:wrap}
+.count{color:var(--muted);font-size:13px}
+.sortbox{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+
+/* ---------- grid of cards ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;display:flex;flex-direction:column;gap:10px;box-shadow:var(--shadow);transition:transform .12s ease, box-shadow .12s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgba(20,30,60,.06), 0 16px 32px -14px rgba(20,30,60,.26)}
+.card-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.co-row{display:flex;align-items:center;gap:10px;min-width:0}
+.co-avatar{flex:none;width:36px;height:36px;border-radius:9px;background:var(--surface-2);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:800;font-size:13px;color:var(--accent)}
+.co-name{font-size:12.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{font:700 10.5px var(--body);letter-spacing:.03em;text-transform:uppercase;padding:3px 8px;border-radius:999px;white-space:nowrap}
+.badge.DataAnalyst{background:var(--da-soft);color:var(--da)}
+.badge.BusinessAnalyst{background:var(--ba-soft);color:var(--ba)}
+.badge.DataScientist{background:var(--ds-soft);color:var(--ds)}
+.title{font-family:var(--display);font-weight:700;font-size:1.03rem;line-height:1.35;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12.5px;color:var(--muted)}
+.meta b{color:var(--ink);font-weight:500}
+.score-row{display:flex;align-items:center;gap:10px}
+.score-bar{flex:1;height:7px;border-radius:999px;background:var(--surface-2);overflow:hidden}
+.score-bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),#8f6bff)}
+.score-num{font-family:var(--mono);font-size:12.5px;color:var(--ink);min-width:34px;text-align:right}
+.skills{display:flex;flex-wrap:wrap;gap:5px}
+.skill{font-size:11px;background:var(--surface-2);border:1px solid var(--line);color:var(--muted);padding:2px 7px;border-radius:6px}
+.jd{display:none;margin-top:2px;background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:13px;line-height:1.55;max-height:280px;overflow:auto;white-space:pre-wrap}
+.jd.open{display:block}
+.card-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:4px}
+.btn{font:600 13px var(--body);border-radius:8px;padding:8px 13px;cursor:pointer;border:1px solid transparent;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{background:var(--surface-2);color:var(--ink);border-color:var(--line)}
+.track-select{font:600 12.5px var(--body);border:1px solid var(--line);border-radius:8px;background:var(--surface-2);color:var(--ink);padding:7px 9px}
+.track-select.st-Applied{background:var(--accent-soft);color:var(--accent);border-color:transparent}
+.track-select.st-Interviewing{background:var(--ba-soft);color:var(--ba);border-color:transparent}
+.track-select.st-Offer{background:var(--da-soft);color:var(--da);border-color:transparent}
+.track-select.st-Rejected{background:var(--surface-2);color:var(--muted);text-decoration:line-through}
+.empty{padding:60px 20px;text-align:center;color:var(--muted)}
+.empty b{display:block;color:var(--ink);font-family:var(--display);font-size:1.1rem;margin-bottom:6px}
+footer{margin-top:36px;color:var(--muted);font-size:12.5px;text-align:center}
+footer a{color:var(--accent)}
+@media(max-width:640px){.controls{position:static}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="brand">
+      <div class="mark">MP</div>
+      <div>
+        <h1>Analytics Job Radar — Mumbai</h1>
+        <p>Data Analyst · Business Analyst · Data Scientist openings, last 7 days, scored against Meet Panchal's resume</p>
+      </div>
+    </div>
+    <div class="hdr-actions">
+      <button class="icon-btn" id="theme-btn" title="Toggle theme" aria-label="Toggle theme">◐</button>
+      <a class="icon-btn" id="refresh-btn" title="Reload data" aria-label="Reload data" href="#">⟳</a>
+    </div>
+  </header>
+
+  <section class="stats" id="stats"></section>
+
+  <section class="controls">
+    <div class="controls-inner">
+      <div class="search">
+        <span>🔎</span>
+        <input id="q" type="search" placeholder="Search title, company, skill, keyword…" autocomplete="off">
+      </div>
+      <div class="filter-row">
+        <details class="msel" id="msel-company"><summary>Company <span class="count-badge"></span></summary><div class="panel"></div></details>
+        <details class="msel" id="msel-category"><summary>Role type <span class="count-badge"></span></summary><div class="panel"></div></details>
+        <details class="msel" id="msel-location"><summary>Location <span class="count-badge"></span></summary><div class="panel"></div></details>
+        <details class="msel" id="msel-source"><summary>Source <span class="count-badge"></span></summary><div class="panel"></div></details>
+        <select class="plain" id="sel-date">
+          <option value="7">Posted: last 7 days</option>
+          <option value="3">Posted: last 3 days</option>
+          <option value="1">Posted: last 24 hours</option>
+        </select>
+        <select class="plain" id="sel-track">
+          <option value="">Tracking: all</option>
+          <option value="Not tracked">Not tracked</option>
+          <option value="Applied">Applied</option>
+          <option value="Interviewing">Interviewing</option>
+          <option value="Offer">Offer</option>
+          <option value="Rejected">Rejected</option>
+        </select>
+      </div>
+      <div class="range-row">
+        <label for="sel-score" style="font-size:12.5px;color:var(--muted);white-space:nowrap">Min match score</label>
+        <input type="range" id="sel-score" min="0" max="100" step="5" value="0">
+        <span class="mono" id="sel-score-val" style="font-size:12.5px">0%</span>
+      </div>
+      <div class="chips" id="active-chips"></div>
+    </div>
+  </section>
+
+  <div class="toolbar">
+    <div class="count" id="result-count"></div>
+    <div class="sortbox">
+      Sort by
+      <select class="plain" id="sort-by" style="width:auto">
+        <option value="score">Match score</option>
+        <option value="date">Posted date</option>
+        <option value="company">Company</option>
+      </select>
+    </div>
+  </div>
+
+  <section class="grid" id="grid"></section>
+  <div class="empty" id="empty-state" hidden><b>No openings match these filters</b>Try widening the date range or clearing a filter.</div>
+
+  <footer>
+    Data: Job Seek (jseek.co) primary · freehire.me fallback for Mumbai-tagged companies in <code>company_scores.csv</code>.
+    Generated <span id="gen-time"></span>. Tracking status is stored only in your browser.
+    Source: <a href="https://github.com/Meetpanchal58/JOB_AI_Copilot" target="_blank" rel="noopener">JOB_AI_Copilot</a>
+  </footer>
+</div>
+
+<script type="application/json" id="jobs-data">__JOBS_JSON__</script>
+<script>
+/* ======================= data load ======================= */
+const RAW = JSON.parse(document.getElementById("jobs-data").textContent || "{}");
+let JOBS = (RAW.jobs || []).map((j, i) => ({...j, _id: i}));
+const GENERATED_AT = RAW.generatedAt || "";
+
+/* ======================= state ======================= */
+const LS_TRACK = "jobradar.track.v1";
+const LS_THEME = "jobradar.theme.v1";
+const state = {
+  q: "",
+  company: new Set(),
+  category: new Set(),
+  location: new Set(),
+  source: new Set(),
+  days: 7,
+  track: "",
+  minScore: 0,
+  sort: "score",
+};
+
+function loadTrack(){ try { return JSON.parse(localStorage.getItem(LS_TRACK) || "{}"); } catch(e){ return {}; } }
+function saveTrack(map){ try { localStorage.setItem(LS_TRACK, JSON.stringify(map)); } catch(e){} }
+let TRACK = loadTrack();
+
+/* ======================= theme ======================= */
+(function initTheme(){
+  const saved = localStorage.getItem(LS_THEME);
+  if (saved) document.documentElement.setAttribute("data-theme", saved);
+  document.getElementById("theme-btn").onclick = () => {
+    const cur = document.documentElement.getAttribute("data-theme") ||
+      (matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light");
+    const next = cur === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", next);
+    localStorage.setItem(LS_THEME, next);
+  };
+})();
+document.getElementById("refresh-btn").onclick = (e) => { e.preventDefault(); location.reload(); };
+
+/* ======================= helpers ======================= */
+const $ = (id) => document.getElementById(id);
+function escapeHtml(s){ return String(s||"").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function daysAgo(dateStr){
+  if(!dateStr) return null;
+  const d = new Date(dateStr + "T00:00:00Z");
+  if(isNaN(d)) return null;
+  const today = new Date(); today.setUTCHours(0,0,0,0);
+  return Math.round((today - d) / 86400000);
+}
+function relDate(dateStr){
+  const n = daysAgo(dateStr);
+  if(n === null) return dateStr || "—";
+  if(n <= 0) return "Today";
+  if(n === 1) return "Yesterday";
+  return `${n}d ago`;
+}
+function initials(name){
+  return (name||"?").split(/[\s&]+/).filter(Boolean).slice(0,2).map(w=>w[0]).join("").toUpperCase();
+}
+function catClass(cat){ return (cat||"").replace(/\s+/g,""); }
+
+/* ======================= filter option population ======================= */
+function uniqSorted(key){
+  return [...new Set(JOBS.map(j => j[key]).filter(Boolean))].sort((a,b)=>a.localeCompare(b));
+}
+function buildMultiSelect(id, key, labelFn){
+  const el = $(id), panel = el.querySelector(".panel");
+  const values = uniqSorted(key);
+  panel.innerHTML = `<div class="row-actions"><span data-act="all">Select all</span><span data-act="none">Clear</span></div>` +
+    values.map(v => `<label><input type="checkbox" value="${escapeHtml(v)}"> ${escapeHtml(labelFn ? labelFn(v) : v)}</label>`).join("");
+  panel.querySelectorAll("input").forEach(cb => cb.onchange = () => {
+    if(cb.checked) state[key].add(cb.value); else state[key].delete(cb.value);
+    syncSummary(id, key, values.length); renderChips(); render();
+  });
+  panel.querySelector('[data-act="all"]').onclick = () => {
+    panel.querySelectorAll("input").forEach(cb => { cb.checked = true; state[key].add(cb.value); });
+    syncSummary(id, key, values.length); renderChips(); render();
+  };
+  panel.querySelector('[data-act="none"]').onclick = () => {
+    panel.querySelectorAll("input").forEach(cb => cb.checked = false);
+    state[key].clear(); syncSummary(id, key, values.length); renderChips(); render();
+  };
+  syncSummary(id, key, values.length);
+}
+function syncSummary(id, key, total){
+  const el = $(id);
+  const n = state[key].size;
+  el.querySelector(".count-badge").textContent = n ? `(${n})` : "";
+}
+
+/* ======================= chips ======================= */
+function renderChips(){
+  const wrap = $("active-chips");
+  const chips = [];
+  for(const key of ["company","category","location","source"]){
+    for(const v of state[key]) chips.push({key, v});
+  }
+  if(state.q) chips.push({key:"q", v:`“${state.q}”`});
+  if(state.minScore>0) chips.push({key:"minScore", v:`match ≥ ${state.minScore}%`});
+  if(!chips.length){ wrap.innerHTML = ""; return; }
+  wrap.innerHTML = chips.map(c => `<span class="chip" data-key="${c.key}" data-v="${escapeHtml(typeof c.v==='string'?c.v:'')}">${escapeHtml(c.v)}<button aria-label="remove">×</button></span>`).join("") +
+    `<span class="reset-link" id="reset-all">Reset all</span>`;
+  wrap.querySelectorAll(".chip button").forEach(btn => btn.onclick = () => {
+    const chip = btn.parentElement, key = chip.dataset.key;
+    if(key==="q"){ state.q=""; $("q").value=""; }
+    else if(key==="minScore"){ state.minScore=0; $("sel-score").value=0; $("sel-score-val").textContent="0%"; }
+    else { state[key].delete(chip.dataset.v); refreshCheckboxes(key); }
+    renderChips(); render();
+  });
+  const reset = $("reset-all");
+  if(reset) reset.onclick = resetAll;
+}
+function refreshCheckboxes(key){
+  const panelId = {company:"msel-company", category:"msel-category", location:"msel-location", source:"msel-source"}[key];
+  if(!panelId) return;
+  document.querySelectorAll(`#${panelId} input`).forEach(cb => cb.checked = state[key].has(cb.value));
+  syncSummary(panelId, key);
+}
+function resetAll(){
+  state.q=""; state.company.clear(); state.category.clear(); state.location.clear(); state.source.clear();
+  state.minScore=0; state.days=7; state.track="";
+  $("q").value=""; $("sel-score").value=0; $("sel-score-val").textContent="0%";
+  $("sel-date").value="7"; $("sel-track").value="";
+  ["company","category","location","source"].forEach(refreshCheckboxes);
+  renderChips(); render();
+}
+
+/* ======================= matching + render ======================= */
+function matches(j){
+  if(state.company.size && !state.company.has(j.company)) return false;
+  if(state.category.size && !state.category.has(j.job_title_analysed)) return false;
+  if(state.location.size && !state.location.has(j.location)) return false;
+  if(state.source.size && !state.source.has(j.source)) return false;
+  if(state.minScore && (j.match_score||0) < state.minScore) return false;
+  const age = daysAgo(j.posted_date);
+  if(age !== null && age > state.days) return false;
+  const trackStatus = TRACK[j._id] || "Not tracked";
+  if(state.track && trackStatus !== state.track) return false;
+  if(state.q){
+    const hay = `${j.company} ${j.job_title} ${j.description} ${j.matched_skills}`.toLowerCase();
+    if(!hay.includes(state.q.toLowerCase())) return false;
+  }
+  return true;
+}
+function sortJobs(list){
+  const copy = [...list];
+  if(state.sort === "score") copy.sort((a,b)=> (b.match_score||0)-(a.match_score||0));
+  else if(state.sort === "date") copy.sort((a,b)=> (b.posted_date||"").localeCompare(a.posted_date||""));
+  else if(state.sort === "company") copy.sort((a,b)=> (a.company||"").localeCompare(b.company||""));
+  return copy;
+}
+
+function cardHtml(j){
+  const skills = (j.matched_skills||"").split(";").map(s=>s.trim()).filter(Boolean).slice(0,6);
+  const status = TRACK[j._id] || "Not tracked";
+  const cat = catClass(j.job_title_analysed);
+  return `
+  <article class="card" data-id="${j._id}">
+    <div class="card-top">
+      <div class="co-row">
+        <div class="co-avatar">${escapeHtml(initials(j.company))}</div>
+        <div><div class="co-name">${escapeHtml(j.company)}</div></div>
+      </div>
+      <span class="badge ${cat}">${escapeHtml(j.job_title_analysed||"")}</span>
+    </div>
+    <h3 class="title">${escapeHtml(j.job_title)}</h3>
+    <div class="meta">
+      <span>📍 <b>${escapeHtml(j.location||"Mumbai")}</b></span>
+      <span>🗓 <b>${escapeHtml(relDate(j.posted_date))}</b></span>
+      <span>🔗 <b>${escapeHtml(j.source||"")}</b></span>
+    </div>
+    <div class="score-row" title="Resume keyword overlap">
+      <div class="score-bar"><i style="width:${Math.max(4,j.match_score||0)}%"></i></div>
+      <span class="score-num">${j.match_score||0}%</span>
+    </div>
+    ${skills.length ? `<div class="skills">${skills.map(s=>`<span class="skill">${escapeHtml(s)}</span>`).join("")}</div>` : ""}
+    <div class="jd" id="jd-${j._id}">${escapeHtml(j.description || "No description available — see the full posting via Apply.")}</div>
+    <div class="card-actions">
+      <a class="btn primary" href="${escapeHtml(j.apply_link||'#')}" target="_blank" rel="noopener">Apply ↗</a>
+      <button class="btn ghost" data-jd-toggle="${j._id}">View JD</button>
+      <select class="track-select st-${status.replace(/\s+/g,'')}" data-track="${j._id}">
+        ${["Not tracked","Applied","Interviewing","Offer","Rejected"].map(s=>`<option value="${s}" ${s===status?"selected":""}>${s}</option>`).join("")}
+      </select>
+    </div>
+  </article>`;
+}
+
+function render(){
+  const filtered = sortJobs(JOBS.filter(matches));
+  $("result-count").textContent = `${filtered.length} of ${JOBS.length} openings`;
+  const grid = $("grid");
+  grid.innerHTML = filtered.map(cardHtml).join("");
+  $("empty-state").hidden = filtered.length !== 0;
+  grid.querySelectorAll("[data-jd-toggle]").forEach(btn => btn.onclick = () => {
+    const id = btn.dataset.jdToggle;
+    const jd = $(`jd-${id}`);
+    jd.classList.toggle("open");
+    btn.textContent = jd.classList.contains("open") ? "Hide JD" : "View JD";
+  });
+  grid.querySelectorAll("[data-track]").forEach(sel => sel.onchange = () => {
+    const id = sel.dataset.track;
+    TRACK[id] = sel.value; saveTrack(TRACK);
+    sel.className = `track-select st-${sel.value.replace(/\s+/g,'')}`;
+  });
+  renderStats();
+}
+
+function renderStats(){
+  const visible = JOBS.filter(matches);
+  const byCat = {};
+  JOBS.forEach(j => byCat[j.job_title_analysed] = (byCat[j.job_title_analysed]||0)+1);
+  const companies = new Set(JOBS.map(j=>j.company)).size;
+  $("stats").innerHTML = `
+    <div class="stat"><b>${JOBS.length}</b><span>Total openings</span></div>
+    <div class="stat da"><b>${byCat["Data Analyst"]||0}</b><span>Data Analyst</span></div>
+    <div class="stat ba"><b>${byCat["Business Analyst"]||0}</b><span>Business Analyst</span></div>
+    <div class="stat ds"><b>${byCat["Data Scientist"]||0}</b><span>Data Scientist</span></div>
+    <div class="stat"><b>${companies}</b><span>Companies covered</span></div>
+  `;
+}
+
+/* ======================= init ======================= */
+function init(){
+  buildMultiSelect("msel-company", "company");
+  buildMultiSelect("msel-category", "category");
+  buildMultiSelect("msel-location", "location");
+  buildMultiSelect("msel-source", "source");
+
+  $("q").oninput = (e) => { state.q = e.target.value; renderChips(); render(); };
+  $("sel-date").onchange = (e) => { state.days = Number(e.target.value); render(); };
+  $("sel-track").onchange = (e) => { state.track = e.target.value; render(); };
+  $("sel-score").oninput = (e) => { state.minScore = Number(e.target.value); $("sel-score-val").textContent = state.minScore + "%"; render(); };
+  $("sort-by").onchange = (e) => { state.sort = e.target.value; render(); };
+
+  document.addEventListener("click", (e) => {
+    document.querySelectorAll("details.msel[open]").forEach(d => {
+      if(!d.contains(e.target)) d.removeAttribute("open");
+    });
+  });
+
+  $("gen-time").textContent = GENERATED_AT ? new Date(GENERATED_AT).toLocaleString() : "just now";
+  render();
+}
+init();
+</script>
+</body>
+</html>

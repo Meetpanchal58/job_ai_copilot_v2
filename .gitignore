@@ -1,0 +1,12 @@
+# Generated run logs (kept locally for debugging, not checked in)
+*.log
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
